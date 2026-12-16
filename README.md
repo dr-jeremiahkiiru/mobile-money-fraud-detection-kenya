@@ -13,4 +13,4 @@ Early-stage. Data handling, methodology and results will be added as the work is
 
 ## Portfolio
 
-https://dr-jeremiahkiiru.github.io/jeremiah-kiru-portfolio/
+https://dr-jeremiahkiiru.github.io/
